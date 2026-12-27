@@ -16,16 +16,6 @@ output "web_server_instance_id" {
   value       = aws_instance.web_server.id
 }
 
-output "ansible_controller_private_ip" {
-  description = "Private IP address of the Ansible controller"
-  value       = aws_instance.ansible_controller.private_ip
-}
-
-output "ansible_controller_instance_id" {
-  description = "Instance ID of the Ansible controller"
-  value       = aws_instance.ansible_controller.id
-}
-
 output "monitoring_server_private_ip" {
   description = "Private IP address of the monitoring server"
   value       = aws_instance.monitoring_server.private_ip

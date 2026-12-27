@@ -7,9 +7,6 @@
 [webservers]
 web-server ansible_host=${web_server_id}
 
-[ansible_controller]
-ansible-controller ansible_host=${ansible_controller_id}
-
 [monitoring_servers]
 monitoring-server ansible_host=${monitoring_server_id}
 

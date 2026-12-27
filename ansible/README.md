@@ -89,9 +89,6 @@ Test SSH connectivity to all servers:
 # Test connection to web server
 ansible webservers -m ping
 
-# Test connection to ansible controller
-ansible ansible_controller -m ping
-
 # Test connection to monitoring server
 ansible monitoring_servers -m ping
 ```
@@ -176,5 +173,5 @@ ansible-playbook playbook.yml --tags monitoring
 ### Network Access
 
 - **Web Server**: Port 80 is open to the internet. SSH is not.
-- **Ansible Controller & Monitoring Server**: No public access
-- **SSH and Ansible**: Reach all three servers from your local machine through Session Manager, with no bastion host
+- **Monitoring Server**: No public access
+- **SSH and Ansible**: Reach both servers from your local machine through Session Manager, with no bastion host
